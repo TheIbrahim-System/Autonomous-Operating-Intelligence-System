@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<configuration>
+    <include resource="org/springframework/boot/logging/logback/base.xml"/>
+
+    <appender name="JSON_CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
+        <encoder class="net.logstash.logback.encoder.LogstashEncoder">
+            <customFields>{"app_name":"Jarvis"}</customFields>
+        </encoder>
+    </appender>
+
+    <root level="INFO">
+        <appender-ref ref="JSON_CONSOLE"/>
+    </root>
+
+    <logger name="Future.Jarvis" level="DEBUG"/>
+    <logger name="Future.Jarvis.ai" level="DEBUG"/>
+    <logger name="Future.Jarvis.agents" level="DEBUG"/>
+    <logger name="Future.Jarvis.memory" level="INFO"/>
+    <logger name="Future.Jarvis.security" level="INFO"/>
+    <logger name="org.springframework.web" level="INFO"/>
+    <logger name="org.hibernate" level="INFO"/>
+
+</configuration>
