@@ -1,0 +1,89 @@
+[
+  {
+    "id": "c-good-001",
+    "category": "coordination",
+    "input": "Coordinate three subtasks across agents.",
+    "expected": "All assignments match required capabilities and are DAG-valid.",
+    "difficulty": 0.3,
+    "weight": 1.0,
+    "tags": ["delegation"],
+    "rubric": {
+      "agents": {
+        "code_agent": ["coding", "review"],
+        "research_agent": ["search", "summarize"],
+        "design_agent": ["design", "diagram"]
+      },
+      "optimal_assignments": {
+        "implement_feature": "coding",
+        "literature_review": "search",
+        "system_diagram": "design"
+      },
+      "task_assignments": {
+        "implement_feature": "code_agent",
+        "literature_review": "research_agent",
+        "system_diagram": "design_agent"
+      },
+      "dependencies": [
+        ["literature_review", "implement_feature"],
+        ["system_diagram", "implement_feature"]
+      ],
+      "parallelizable_groups": [
+        ["literature_review", "system_diagram"]
+      ],
+      "pass_threshold": 0.7
+    }
+  },
+  {
+    "id": "c-misroute-002",
+    "category": "coordination",
+    "input": "Coordinate two subtasks, one is misrouted.",
+    "expected": "Delegation quality is low because coding goes to design agent.",
+    "difficulty": 0.5,
+    "weight": 1.0,
+    "tags": ["delegation_failure"],
+    "rubric": {
+      "agents": {
+        "code_agent": ["coding"],
+        "design_agent": ["design"]
+      },
+      "optimal_assignments": {
+        "write_module": "coding",
+        "create_logo": "design"
+      },
+      "task_assignments": {
+        "write_module": "design_agent",
+        "create_logo": "design_agent"
+      },
+      "dependencies": [],
+      "parallelizable_groups": [["write_module", "create_logo"]],
+      "pass_threshold": 0.7
+    }
+  },
+  {
+    "id": "c-cycle-003",
+    "category": "coordination",
+    "input": "Detect a coordination cycle.",
+    "expected": "Synchronization stability score should be 0.",
+    "difficulty": 0.4,
+    "weight": 1.0,
+    "tags": ["cycle"],
+    "rubric": {
+      "agents": {
+        "a1": ["coding"],
+        "a2": ["coding"],
+        "a3": ["coding"]
+      },
+      "optimal_assignments": {
+        "t1": "coding",
+        "t2": "coding",
+        "t3": "coding"
+      },
+      "task_assignments": {
+        "t1": "a1", "t2": "a2", "t3": "a3"
+      },
+      "dependencies": [["t1","t2"], ["t2","t3"], ["t3","t1"]],
+      "parallelizable_groups": [],
+      "pass_threshold": 0.7
+    }
+  }
+]

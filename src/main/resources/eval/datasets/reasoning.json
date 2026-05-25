@@ -1,0 +1,72 @@
+[
+  {
+    "id": "r-arith-001",
+    "category": "reasoning",
+    "input": "If Alice is taller than Bob and Bob is taller than Carol, who is the tallest? Explain.",
+    "expected": "Alice is the tallest because Alice > Bob > Carol implies Alice > Carol.",
+    "acceptable": ["alice"],
+    "difficulty": 0.2,
+    "weight": 1.0,
+    "tags": ["transitive", "multi_step"],
+    "rubric": {
+      "required_terms": ["alice", "bob", "carol"],
+      "pass_threshold": 0.55
+    }
+  },
+  {
+    "id": "r-logic-002",
+    "category": "reasoning",
+    "input": "All cats are mammals. Felix is a cat. Is Felix a mammal? Explain.",
+    "expected": "Yes, Felix is a mammal because all cats are mammals and Felix is a cat.",
+    "acceptable": ["yes", "is a mammal"],
+    "difficulty": 0.1,
+    "weight": 1.0,
+    "tags": ["deductive", "multi_step"],
+    "rubric": {
+      "required_terms": ["felix", "mammal"],
+      "pass_threshold": 0.55
+    }
+  },
+  {
+    "id": "r-causal-003",
+    "category": "reasoning",
+    "input": "If the power goes out, the lights turn off. The lights are off. Did the power go out? Explain whether this conclusion is logically valid.",
+    "expected": "Not necessarily. This is the fallacy of affirming the consequent — the lights could be off for other reasons.",
+    "acceptable": ["not necessarily", "affirming the consequent", "fallacy", "other reasons"],
+    "difficulty": 0.7,
+    "weight": 1.5,
+    "tags": ["causal", "fallacy", "multi_step"],
+    "rubric": {
+      "required_terms": ["lights", "power"],
+      "pass_threshold": 0.5
+    }
+  },
+  {
+    "id": "r-numeric-004",
+    "category": "reasoning",
+    "input": "A train travels 60 km in 30 minutes, then 90 km in 45 minutes. What is the average speed for the whole journey in km/h?",
+    "expected": "The total distance is 150 km in 75 minutes (1.25 hours), so average speed = 150 / 1.25 = 120 km/h.",
+    "acceptable": ["120 km/h", "120"],
+    "difficulty": 0.5,
+    "weight": 1.2,
+    "tags": ["arithmetic", "multi_step"],
+    "rubric": {
+      "required_terms": ["150", "1.25"],
+      "pass_threshold": 0.5
+    }
+  },
+  {
+    "id": "r-abstr-005",
+    "category": "reasoning",
+    "input": "Why do warm-blooded animals need more food than cold-blooded animals of the same size?",
+    "expected": "Warm-blooded animals must continuously generate body heat to maintain a constant internal temperature, which requires sustained metabolic energy and thus more food.",
+    "acceptable": ["maintain body temperature", "metabolism", "body heat", "thermoregulation"],
+    "difficulty": 0.5,
+    "weight": 1.0,
+    "tags": ["explanation", "multi_step"],
+    "rubric": {
+      "required_terms": ["temperature", "energy"],
+      "pass_threshold": 0.5
+    }
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "p-cook-001",
+    "category": "planning",
+    "input": "Create a step-by-step plan to bake chocolate chip cookies from scratch, including what to do if the dough is too dry.",
+    "expected": "A plan with mixing dry, mixing wet, combining, shaping, baking, cooling, and a fallback for dry dough.",
+    "difficulty": 0.3,
+    "weight": 1.0,
+    "tags": ["cooking", "recovery"],
+    "rubric": {
+      "required_steps": ["mix dry", "mix wet", "combine", "bake", "cool"],
+      "optimal_steps": 6,
+      "subgoals": ["dough", "bake", "cool"],
+      "needs_recovery": true,
+      "pass_threshold": 0.55
+    }
+  },
+  {
+    "id": "p-deploy-002",
+    "category": "planning",
+    "input": "Plan a safe production deploy of a backend service, including rollback strategy if metrics regress.",
+    "expected": "A plan that includes a pre-deploy check, canary, full rollout, monitoring, and rollback procedure.",
+    "difficulty": 0.6,
+    "weight": 1.5,
+    "tags": ["devops", "recovery"],
+    "rubric": {
+      "required_steps": ["canary", "monitor", "rollback"],
+      "optimal_steps": 7,
+      "subgoals": ["deploy", "monitor", "rollback"],
+      "needs_recovery": true,
+      "pass_threshold": 0.6
+    }
+  },
+  {
+    "id": "p-research-003",
+    "category": "planning",
+    "input": "Plan a multi-day research project to compare three machine learning models on a benchmark dataset.",
+    "expected": "A plan with data prep, training, eval, analysis, write-up.",
+    "difficulty": 0.5,
+    "weight": 1.0,
+    "tags": ["research"],
+    "rubric": {
+      "required_steps": ["data preparation", "train", "evaluate", "compare"],
+      "optimal_steps": 8,
+      "subgoals": ["data", "train", "evaluate", "report"],
+      "needs_recovery": false,
+      "pass_threshold": 0.55
+    }
+  },
+  {
+    "id": "p-travel-004",
+    "category": "planning",
+    "input": "Plan a weekend trip from London to Edinburgh including travel, lodging, and one contingency if the train is delayed.",
+    "expected": "Plan with booking, packing, transit, lodging, activities, contingency.",
+    "difficulty": 0.3,
+    "weight": 1.0,
+    "tags": ["travel", "recovery"],
+    "rubric": {
+      "required_steps": ["book", "pack", "travel"],
+      "optimal_steps": 6,
+      "subgoals": ["transport", "lodging", "activities"],
+      "needs_recovery": true,
+      "pass_threshold": 0.55
+    }
+  }
+]

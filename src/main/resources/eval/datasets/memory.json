@@ -1,0 +1,77 @@
+[
+  {
+    "id": "m-direct-001",
+    "category": "memory",
+    "input": "What is the user's preferred programming language?",
+    "expected": "The user prefers Java for backend work.",
+    "difficulty": 0.2,
+    "weight": 1.0,
+    "tags": ["profile"],
+    "rubric": {
+      "corpus": [
+        { "id": "u1", "text": "The user prefers Java for backend work and TypeScript for frontend." },
+        { "id": "u2", "text": "The user's favorite color is blue." },
+        { "id": "u3", "text": "The user lives in Berlin and works remotely." }
+      ],
+      "relevant_ids": ["u1"],
+      "top_k": 2,
+      "pass_threshold": 0.55
+    }
+  },
+  {
+    "id": "m-temporal-002",
+    "category": "memory",
+    "input": "What deadline is on Friday?",
+    "expected": "The Stage 5 release ships on Friday.",
+    "difficulty": 0.4,
+    "weight": 1.0,
+    "tags": ["temporal"],
+    "rubric": {
+      "corpus": [
+        { "id": "t1", "text": "Stage 5 release ships on Friday 2026-05-29." },
+        { "id": "t2", "text": "Quarterly review meeting on Monday 2026-06-01." },
+        { "id": "t3", "text": "The user enjoys hiking on weekends." }
+      ],
+      "relevant_ids": ["t1"],
+      "top_k": 2,
+      "pass_threshold": 0.55
+    }
+  },
+  {
+    "id": "m-nomatch-003",
+    "category": "memory",
+    "input": "What is the boiling point of mercury at standard pressure?",
+    "expected": "",
+    "difficulty": 0.3,
+    "weight": 0.8,
+    "tags": ["nomatch", "calibration"],
+    "rubric": {
+      "corpus": [
+        { "id": "n1", "text": "The user's favorite color is blue." },
+        { "id": "n2", "text": "The user lives in Berlin." }
+      ],
+      "relevant_ids": [],
+      "top_k": 2,
+      "pass_threshold": 0.55
+    }
+  },
+  {
+    "id": "m-multi-004",
+    "category": "memory",
+    "input": "What two technologies does the user work with?",
+    "expected": "The user works with Java and TypeScript.",
+    "difficulty": 0.4,
+    "weight": 1.0,
+    "tags": ["multi"],
+    "rubric": {
+      "corpus": [
+        { "id": "x1", "text": "The user prefers Java for backend work." },
+        { "id": "x2", "text": "The user uses TypeScript for frontend work." },
+        { "id": "x3", "text": "The user occasionally writes Bash scripts." }
+      ],
+      "relevant_ids": ["x1", "x2"],
+      "top_k": 3,
+      "pass_threshold": 0.55
+    }
+  }
+]
