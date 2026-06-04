@@ -1,7 +1,7 @@
 # ✅ Stage 2 Verification & Deployment Checklist
 
 **Date**: May 7, 2026
-**Project**: JARVIS Stage 2
+**Project**: A.O.I.S Stage 2
 **Status**: Ready for Deployment
 
 ---
@@ -49,7 +49,7 @@
 - [ ] AgentCommandParserTest (2 tests) ✅ PASSING
 - [ ] StructuredAiResponseTest (6 tests) ✅ PASSING
 - [ ] InMemoryConversationMemoryStoreTest (2 tests) ✅ PASSING
-- [ ] JarvisApplicationTests (1 test) ✅ PASSING
+- [ ] AoisApplicationTests (1 test) ✅ PASSING
 - [ ] **Total: 11/11 PASSING** ✅
 
 ### Integration Tests (Manual)
@@ -119,7 +119,7 @@
 
 ### Environment Variables
 - [ ] Can override application.properties
-- [ ] Variable naming convention: JARVIS_AI_* format
+- [ ] Variable naming convention: AOIS_AI_* format
 - [ ] API keys not logged
 - [ ] Supports both setting styles (env vars and properties)
 
@@ -256,9 +256,9 @@
 - [ ] Schedule deployment window
 
 ### Stage 2 Deployment
-- [ ] Download Jarvis-0.0.1-SNAPSHOT.jar
+- [ ] Download A.O.I.S-0.0.1-SNAPSHOT.jar
 - [ ] Set environment variables:
-  - [ ] JARVIS_JWT_SECRET (min 32 chars)
+  - [ ] AOIS_JWT_SECRET (min 32 chars)
   - [ ] DB_URL (if needed)
   - [ ] DB_USERNAME (if needed)
   - [ ] DB_PASSWORD (if needed)
@@ -420,7 +420,7 @@ Overall Readiness:   ███████████████████�
 
 ## 🎓 Sign-Off
 
-**JARVIS Stage 2 has been:**
+**A.O.I.S Stage 2 has been:**
 
 ✅ Thoroughly audited
 ✅ Completely implemented

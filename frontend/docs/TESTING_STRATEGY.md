@@ -1,6 +1,6 @@
-# Frontend Testing and Validation Strategy for JARVIS Cognitive Operating Platform
+# Frontend Testing and Validation Strategy for A.O.I.S — Autonomous Operating Intelligence System
 
-This document outlines the comprehensive testing and validation strategy for the JARVIS Cognitive Operating Platform frontend. Given the critical nature of a cognitive operating interface, robust testing across multiple layers is essential to ensure reliability, performance, and a high-quality user experience.
+This document outlines the comprehensive testing and validation strategy for the A.O.I.S — Autonomous Operating Intelligence System frontend. Given the critical nature of a cognitive operating interface, robust testing across multiple layers is essential to ensure reliability, performance, and a high-quality user experience.
 
 ## General Principles
 
@@ -105,4 +105,4 @@ Ensures the UI is usable by individuals with disabilities.
     *   **Educate Developers**: Ensure developers are aware of accessibility guidelines (WCAG).
     *   **User Testing**: Conduct testing with actual users with disabilities.
 
-By adhering to this comprehensive testing strategy, the JARVIS Cognitive Operating Platform frontend will be robust, performant, accessible, and ready for production deployment.
+By adhering to this comprehensive testing strategy, the A.O.I.S — Autonomous Operating Intelligence System frontend will be robust, performant, accessible, and ready for production deployment.

@@ -21,7 +21,7 @@ export interface LoginCredentials {
 }
 
 export interface RegisterCredentials extends LoginCredentials {
-  username: string;
+  name: string;  // Changed from 'username' to 'name' to match backend DTO
   email: string;
   // Add any other registration-specific fields here
 }

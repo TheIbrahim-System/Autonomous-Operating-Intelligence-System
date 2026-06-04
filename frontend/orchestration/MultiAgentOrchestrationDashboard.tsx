@@ -4,6 +4,7 @@ import ReactFlow, {
   MiniMap,
   Controls,
   Background,
+  BackgroundVariant,
   useNodesState,
   useEdgesState,
   addEdge,
@@ -117,20 +118,21 @@ const MultiAgentOrchestrationDashboard: React.FC = () => {
               )
             );
             // If task is assigned to an agent, create an edge
-            if (task.assignedAgentId) {
+            const assignedAgentId = task.assignedAgentId;
+            if (assignedAgentId) {
               setEdges((eds) => {
-                const existingEdge = eds.find(e => e.id === `agent-${task.assignedAgentId}-task-${task.id}`);
+                const existingEdge = eds.find(e => e.id === `agent-${assignedAgentId}-task-${task.id}`);
                 if (!existingEdge) {
                   return addEdge({
-                    id: `agent-${task.assignedAgentId}-task-${task.id}`,
-                    source: task.assignedAgentId,
+                    id: `agent-${assignedAgentId}-task-${task.id}`,
+                    source: assignedAgentId,
                     target: task.id,
                     animated: task.status === 'in_progress',
                     label: 'executes',
                     type: 'smoothstep',
                   }, eds);
                 }
-                return eds.map(e => e.id === `agent-${task.assignedAgentId}-task-${task.id}` ? { ...e, animated: task.status === 'in_progress' } : e);
+                return eds.map(e => e.id === `agent-${assignedAgentId}-task-${task.id}` ? { ...e, animated: task.status === 'in_progress' } : e);
               });
             }
             break;
@@ -195,7 +197,7 @@ const MultiAgentOrchestrationDashboard: React.FC = () => {
           return '#fff';
         }} />
         <Controls />
-        <Background variant="dots" gap={12} size={1} />
+        <Background variant={BackgroundVariant.Dots} gap={12} size={1} />
       </ReactFlow>
     </div>
   );

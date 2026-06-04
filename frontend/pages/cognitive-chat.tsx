@@ -8,10 +8,10 @@ function CognitiveChatPage() {
   return (
     <DashboardLayout>
       <Head>
-        <title>Cognitive Chat - JARVIS</title>
+        <title>Cognitive Chat - A.O.I.S</title>
       </Head>
       <h2 className="text-3xl font-bold text-blue-400 mb-6">Cognitive Chat Interface</h2>
-      <p className="text-gray-300 mb-8">Engage with JARVIS, observe real-time cognition, and trace reasoning steps.</p>
+      <p className="text-gray-300 mb-8">Engage with A.O.I.S, observe real-time cognition, and trace reasoning steps.</p>
       <CognitiveChat />
     </DashboardLayout>
   );

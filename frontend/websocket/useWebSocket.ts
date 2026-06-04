@@ -2,7 +2,7 @@
 import { useEffect, useRef, useState, useCallback } from 'react';
 import { WS_BASE_URL } from '../lib/constants';
 
-interface WebSocketOptions {
+export interface WebSocketOptions {
   onOpen?: (event: Event) => void;
   onMessage?: (event: MessageEvent) => void;
   onClose?: (event: CloseEvent) => void;

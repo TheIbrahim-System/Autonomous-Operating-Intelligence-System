@@ -1,5 +1,5 @@
 // frontend/observability/ObservabilityDashboard.tsx
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useMemo } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import {
   fetchLogs,
@@ -10,7 +10,8 @@ import {
 } from '../services/observability';
 import { useAuth } from '../hooks/useAuth';
 import { useEventBus } from '../websocket/EventBusContext';
-import { AppEvent, LogEntry, Metric, SystemHealth, AIProviderStatus, EventPipelineHealth } from '../types/observability';
+import { LogEntry, Metric, SystemHealth, AIProviderStatus, EventPipelineHealth } from '../types/observability';
+import { AppEvent } from '../types/events';
 import {
   LineChart,
   Line,

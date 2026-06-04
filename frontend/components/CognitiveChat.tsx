@@ -111,7 +111,7 @@ const CognitiveChat: React.FC = () => {
                   : 'bg-purple-700 text-white' // System messages
             }`}>
               <div className="font-semibold text-sm mb-1">
-                {msg.sender === 'user' ? 'You' : msg.sender === 'ai' ? 'JARVIS' : 'System'}
+                {msg.sender === 'user' ? 'You' : msg.sender === 'ai' ? 'A.O.I.S' : 'System'}
                 <span className="ml-2 text-xs text-gray-400">{msg.timestamp}</span>
               </div>
               <p className="text-base whitespace-pre-wrap">{msg.content}</p>
@@ -131,7 +131,7 @@ const CognitiveChat: React.FC = () => {
         {isTyping && (
           <div className="flex justify-start">
             <div className="max-w-xl p-3 rounded-lg bg-gray-700 text-white">
-              <div className="font-semibold text-sm mb-1">JARVIS</div>
+              <div className="font-semibold text-sm mb-1">A.O.I.S</div>
               <div className="typing-indicator">
                 <span></span><span></span><span></span>
               </div>
@@ -146,7 +146,7 @@ const CognitiveChat: React.FC = () => {
           type="text"
           value={input}
           onChange={(e) => setInput(e.target.value)}
-          placeholder={isConnected ? "Type your message..." : "Connecting to JARVIS..."}
+          placeholder={isConnected ? "Type your message..." : "Connecting to A.O.I.S..."}
           className="flex-1 px-4 py-2 bg-gray-700 border border-gray-600 rounded-lg text-white focus:outline-none focus:ring-2 focus:ring-blue-500"
           disabled={!isConnected || isTyping}
         />

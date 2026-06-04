@@ -99,7 +99,7 @@ const SafetyGovernance: React.FC = () => {
   // Real-time Safety Alerts from EventBus
   useEffect(() => {
     const unsubscribe = subscribe('SAFETY_ALERT', (event: AppEvent) => {
-      const newAlert = event.payload as SafetyAlert;
+      const newAlert = event.payload as unknown as SafetyAlert;
       alert(`New Safety Alert: ${newAlert.description} (Level: ${newAlert.level})`);
       queryClient.invalidateQueries(['safetyAlerts']); // Refetch alerts to show the new one
     });
@@ -107,7 +107,7 @@ const SafetyGovernance: React.FC = () => {
   }, [subscribe, queryClient]);
 
   const handleEmergencyShutdown = () => {
-    if (window.confirm('WARNING: Are you sure you want to initiate an emergency shutdown of the JARVIS platform? This action is irreversible.')) {
+    if (window.confirm('WARNING: Are you sure you want to initiate an emergency shutdown of the A.O.I.S platform? This action is irreversible.')) {
       const reason = prompt('Please provide a reason for the emergency shutdown:');
       if (reason) {
         emergencyShutdownMutation.mutate(reason);

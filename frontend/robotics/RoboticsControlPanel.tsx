@@ -50,7 +50,7 @@ const RoboticsControlPanel: React.FC = () => {
   // Real-time updates from EventBus
   useEffect(() => {
     const unsubscribeRobotStatus = subscribe('ROBOTICS_TELEMETRY', (event: AppEvent) => {
-      const telemetry = event.payload as SensorData | ActuatorStatus | Robot; // Telemetry can be various types
+      const telemetry = event.payload as unknown as SensorData | ActuatorStatus | Robot; // Telemetry can be various types
       if ('status' in telemetry && 'id' in telemetry) { // Assuming it's a Robot status update
         queryClient.setQueryData(['robots', user?.id], (oldRobots: Robot[] | undefined) => {
           if (!oldRobots) return [];
@@ -62,7 +62,7 @@ const RoboticsControlPanel: React.FC = () => {
     });
 
     const unsubscribeRobotCommandStatus = subscribe('ROBOT_COMMAND_STATUS', (event: AppEvent) => {
-      const commandStatus = event.payload as RobotCommand;
+      const commandStatus = event.payload as unknown as RobotCommand;
       console.log('Robot Command Status Update:', commandStatus);
       // Potentially update UI to show command execution progress
     });

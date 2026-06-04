@@ -9,6 +9,7 @@ export default function Login() {
   const [email, setEmail] = useState('');
   const [password, setPassword] = useState('');
   const [error, setError] = useState('');
+  const [fieldErrors, setFieldErrors] = useState<Record<string, string>>({});
   const { login, isLoading, isAuthenticated } = useAuth();
   const router = useRouter();
 
@@ -20,21 +21,41 @@ export default function Login() {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setError('');
+    setFieldErrors({});
     try {
       await login({ email, password });
     } catch (err: any) {
-      setError(err.message || 'An unexpected error occurred during login.');
+      // Try to extract field-level errors from response
+      if (err.response?.data?.errors) {
+        setFieldErrors(err.response.data.errors);
+        setError(err.response.data.message || 'Login failed');
+      } else if (typeof err === 'string') {
+        // Check if the error message is JSON
+        try {
+          const jsonError = JSON.parse(err);
+          if (jsonError.errors) {
+            setFieldErrors(jsonError.errors);
+            setError(jsonError.message || 'Login failed');
+          } else {
+            setError(err);
+          }
+        } catch {
+          setError(err);
+        }
+      } else {
+        setError(err.message || 'An unexpected error occurred during login.');
+      }
     }
   };
 
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-900 text-white">
       <Head>
-        <title>Login - JARVIS</title>
+        <title>Login - A.O.I.S</title>
       </Head>
 
       <div className="bg-gray-800 p-8 rounded-lg shadow-lg w-full max-w-md">
-        <h2 className="text-3xl font-bold text-center text-blue-400 mb-6">Login to JARVIS</h2>
+        <h2 className="text-3xl font-bold text-center text-blue-400 mb-6">Login to A.O.I.S</h2>
         {error && <p className="text-red-500 text-center mb-4">{error}</p>}
         <form onSubmit={handleSubmit} className="space-y-6">
           <div>
@@ -50,6 +71,9 @@ export default function Login() {
               required
               disabled={isLoading}
             />
+            {fieldErrors.email && (
+              <p className="mt-1 text-sm text-red-400">{fieldErrors.email}</p>
+            )}
           </div>
           <div>
             <label htmlFor="password" className="block text-sm font-medium text-gray-300">
@@ -64,6 +88,9 @@ export default function Login() {
               required
               disabled={isLoading}
             />
+            {fieldErrors.password && (
+              <p className="mt-1 text-sm text-red-400">{fieldErrors.password}</p>
+            )}
           </div>
           <button
             type="submit"
@@ -74,7 +101,7 @@ export default function Login() {
           </button>
         </form>
         <p className="mt-6 text-center text-gray-400">
-          Don't have an account?{' '}
+           Don&apos;t have an account?{' '}
           <Link href="/register" className="font-medium text-blue-400 hover:text-blue-300">
             Register
           </Link>

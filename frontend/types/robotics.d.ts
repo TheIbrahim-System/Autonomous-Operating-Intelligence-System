@@ -65,3 +65,5 @@ export interface RoboticsEvent {
   timestamp: string;
   payload: Robot | SensorData | ActuatorStatus | RobotCommand | SpatialMap;
 }
+
+export type { AppEvent } from './events';

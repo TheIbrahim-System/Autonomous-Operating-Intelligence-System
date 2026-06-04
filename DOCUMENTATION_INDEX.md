@@ -1,4 +1,4 @@
-# 📑 JARVIS Stage 2 - Complete Documentation Index
+# 📑 A.O.I.S Stage 2 - Complete Documentation Index
 
 **Project Status**: ✅ COMPLETE & PRODUCTION READY
 **Date**: May 7, 2026
@@ -241,7 +241,7 @@
 **Hard (Advanced)**
 - STAGE2_COMPLETION_REPORT.md (full)
 - STAGE2_ARCHITECTURE.md (all sections)
-- Source code in `src/main/java/Future/Jarvis/ai/`
+- Source code in `src/main/java/Future/Aois/ai/`
 
 ---
 
@@ -433,7 +433,7 @@ After reading documentation, you should be able to:
 
 ---
 
-**Welcome to JARVIS Stage 2! 🚀**
+**Welcome to A.O.I.S Stage 2! 🚀**
 
 *The system is ready. The documentation is comprehensive. You've got this.*
 

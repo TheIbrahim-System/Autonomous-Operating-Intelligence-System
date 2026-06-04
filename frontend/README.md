@@ -1,3 +1,3 @@
-# JARVIS Cognitive Operating Platform Frontend
+# A.O.I.S — Autonomous Operating Intelligence System Frontend
 
-This directory contains the Next.js application for the JARVIS Cognitive Operating Platform.
+This directory contains the Next.js application for the A.O.I.S — Autonomous Operating Intelligence System.

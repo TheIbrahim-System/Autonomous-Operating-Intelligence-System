@@ -36,7 +36,7 @@ class ErrorBoundary extends Component<Props, State> {
       return (
         <div className="min-h-screen flex flex-col items-center justify-center bg-red-900 text-white p-4">
           <h1 className="text-4xl font-bold mb-4">Oops! Something went wrong.</h1>
-          <p className="text-lg mb-4">We're sorry, but an unexpected error occurred.</p>
+           <p className="text-lg mb-4">We&apos;re sorry, but an unexpected error occurred.</p>
           {this.state.error && (
             <div className="bg-red-800 p-4 rounded-md text-sm text-red-200 max-w-lg overflow-auto">
               <p className="font-semibold">Error Message:</p>

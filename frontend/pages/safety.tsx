@@ -8,10 +8,10 @@ function SafetyPage() {
   return (
     <DashboardLayout>
       <Head>
-        <title>Safety & Governance - JARVIS</title>
+        <title>Safety & Governance - A.O.I.S</title>
       </Head>
       <h2 className="text-3xl font-bold text-blue-400 mb-6">Safety & Governance Interface</h2>
-      <p className="text-gray-300 mb-8">Manage safety protocols, review autonomous actions, and ensure secure operation of the JARVIS platform.</p>
+      <p className="text-gray-300 mb-8">Manage safety protocols, review autonomous actions, and ensure secure operation of the A.O.I.S platform.</p>
       <SafetyGovernance />
     </DashboardLayout>
   );

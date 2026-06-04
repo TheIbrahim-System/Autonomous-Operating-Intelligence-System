@@ -17,18 +17,18 @@ export default function Home() {
   return (
     <div className="min-h-screen bg-gray-900 text-white flex flex-col items-center justify-center">
       <Head>
-        <title>JARVIS Cognitive Operating Platform</title>
+        <title>A.O.I.S — Autonomous Operating Intelligence System</title>
         <meta name="description" content="The future of AI interaction" />
         <link rel="icon" href="/favicon.ico" />
       </Head>
 
       <main className="flex flex-col items-center justify-center w-full flex-1 px-20 text-center">
         <h1 className="text-6xl font-bold text-blue-400">
-          Welcome to JARVIS
+          Welcome to A.O.I.S
         </h1>
 
         <p className="mt-3 text-2xl">
-          Your Cognitive Operating Platform
+          Autonomous Operating Intelligence System
         </p>
 
         <div className="flex flex-wrap items-center justify-around mt-6 sm:w-full md:w-2/3 lg:w-1/2">
@@ -47,14 +47,14 @@ export default function Home() {
               <Link href="/login" className="p-6 mt-6 text-left border rounded-xl hover:text-blue-600 hover:border-blue-600 transition-colors">
                 <h3 className="text-2xl font-bold">Login &rarr;</h3>
                 <p className="mt-4 text-xl">
-                  Access your existing JARVIS account.
+                  Access your existing A.O.I.S account.
                 </p>
               </Link>
 
               <Link href="/register" className="p-6 mt-6 text-left border rounded-xl hover:text-blue-600 hover:border-blue-600 transition-colors">
                 <h3 className="text-2xl font-bold">Register &rarr;</h3>
                 <p className="mt-4 text-xl">
-                  Create a new JARVIS account.
+                  Create a new A.O.I.S account.
                 </p>
               </Link>
             </>
@@ -69,7 +69,7 @@ export default function Home() {
           target="_blank"
           rel="noopener noreferrer"
         >
-          Powered by JARVIS AI
+          Powered by A.O.I.S
         </a>
       </footer>
     </div>

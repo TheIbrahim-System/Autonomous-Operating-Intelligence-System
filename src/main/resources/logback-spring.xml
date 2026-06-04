@@ -4,7 +4,7 @@
 
     <appender name="JSON_CONSOLE" class="ch.qos.logback.core.ConsoleAppender">
         <encoder class="net.logstash.logback.encoder.LogstashEncoder">
-            <customFields>{"app_name":"Jarvis"}</customFields>
+            <customFields>{"app_name":"AOIS"}</customFields>
         </encoder>
     </appender>
 
@@ -12,11 +12,11 @@
         <appender-ref ref="JSON_CONSOLE"/>
     </root>
 
-    <logger name="Future.Jarvis" level="DEBUG"/>
-    <logger name="Future.Jarvis.ai" level="DEBUG"/>
-    <logger name="Future.Jarvis.agents" level="DEBUG"/>
-    <logger name="Future.Jarvis.memory" level="INFO"/>
-    <logger name="Future.Jarvis.security" level="INFO"/>
+    <logger name="Future.Aois" level="DEBUG"/>
+    <logger name="Future.Aois.ai" level="DEBUG"/>
+    <logger name="Future.Aois.agents" level="DEBUG"/>
+    <logger name="Future.Aois.memory" level="INFO"/>
+    <logger name="Future.Aois.security" level="INFO"/>
     <logger name="org.springframework.web" level="INFO"/>
     <logger name="org.hibernate" level="INFO"/>
 

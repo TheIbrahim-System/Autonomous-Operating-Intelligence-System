@@ -6,7 +6,7 @@ export default function Unauthorized() {
   return (
     <div className="min-h-screen flex flex-col items-center justify-center bg-gray-900 text-white">
       <Head>
-        <title>Unauthorized - JARVIS</title>
+        <title>Unauthorized - A.O.I.S</title>
       </Head>
 
       <div className="text-center p-8 bg-gray-800 rounded-lg shadow-lg">

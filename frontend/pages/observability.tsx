@@ -8,10 +8,10 @@ function ObservabilityPage() {
   return (
     <DashboardLayout>
       <Head>
-        <title>Observability - JARVIS</title>
+        <title>Observability - A.O.I.S</title>
       </Head>
       <h2 className="text-3xl font-bold text-blue-400 mb-6">Observability & Diagnostics</h2>
-      <p className="text-gray-300 mb-8">Monitor system health, view real-time metrics, traces, and analyze performance across the JARVIS platform.</p>
+      <p className="text-gray-300 mb-8">Monitor system health, view real-time metrics, traces, and analyze performance across the A.O.I.S platform.</p>
       <ObservabilityDashboard />
     </DashboardLayout>
   );

@@ -62,3 +62,5 @@ export interface EventPipelineHealth {
   errorCount?: number;
   details?: string;
 }
+
+export type { AppEvent } from './events';

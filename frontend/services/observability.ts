@@ -2,6 +2,7 @@
 
 import { API_BASE_URL } from '../lib/constants';
 import { LogEntry, Metric, TraceSpan, SystemHealth, AIProviderStatus, EventPipelineHealth } from '../types/observability';
+import { LogLevel } from '../types/observability';
 
 export const fetchLogs = async (
   userId: string,

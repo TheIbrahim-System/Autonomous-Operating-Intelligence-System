@@ -9,7 +9,7 @@ interface DashboardLayoutProps {
   title?: string;
 }
 
-const DashboardLayout = ({ children, title = 'JARVIS Dashboard' }: DashboardLayoutProps) => {
+const DashboardLayout = ({ children, title = 'A.O.I.S Dashboard' }: DashboardLayoutProps) => {
   const { user, logout, isLoading } = useAuth();
 
   if (isLoading) {
@@ -28,7 +28,7 @@ const DashboardLayout = ({ children, title = 'JARVIS Dashboard' }: DashboardLayo
 
       <header className="w-full bg-gray-800 p-4 flex justify-between items-center shadow-md">
         <Link href="/dashboard" className="text-2xl font-bold text-blue-400 hover:text-blue-300 transition-colors">
-          JARVIS
+          A.O.I.S
         </Link>
         <nav>
           <ul className="flex space-x-4">
@@ -56,7 +56,7 @@ const DashboardLayout = ({ children, title = 'JARVIS Dashboard' }: DashboardLayo
       </main>
 
       <footer className="w-full bg-gray-800 p-4 text-center text-gray-500 border-t border-gray-700">
-        © {new Date().getFullYear()} JARVIS Cognitive Operating Platform
+        © {new Date().getFullYear()} A.O.I.S — Autonomous Operating Intelligence System
       </footer>
     </div>
   );

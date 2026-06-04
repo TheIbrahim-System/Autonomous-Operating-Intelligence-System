@@ -8,10 +8,10 @@ function WorldModelPage() {
   return (
     <DashboardLayout>
       <Head>
-        <title>World Model Visualization - JARVIS</title>
+        <title>World Model Visualization - A.O.I.S</title>
       </Head>
       <h2 className="text-3xl font-bold text-blue-400 mb-6">World Model Visualization</h2>
-      <p className="text-gray-300 mb-8">Visualize JARVIS's understanding of entities, relationships, environmental state, and predictions.</p>
+       <p className="text-gray-300 mb-8">Visualize A.O.I.S&apos;s understanding of entities, relationships, environmental state, and predictions.</p>
       <WorldModelVisualization />
     </DashboardLayout>
   );

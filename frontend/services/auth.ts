@@ -14,7 +14,10 @@ export const login = async (credentials: LoginCredentials): Promise<AuthResponse
 
   if (!response.ok) {
     const errorData = await response.json();
-    throw new Error(errorData.message || 'Login failed');
+    // Create a custom error object with the full error response attached
+    const error = new Error(errorData.message || 'Login failed');
+    (error as any).response = { data: errorData };
+    throw error;
   }
 
   return response.json();
@@ -31,7 +34,10 @@ export const register = async (credentials: RegisterCredentials): Promise<AuthRe
 
   if (!response.ok) {
     const errorData = await response.json();
-    throw new Error(errorData.message || 'Registration failed');
+    // Create a custom error object with the full error response attached
+    const error = new Error(errorData.message || 'Registration failed');
+    (error as any).response = { data: errorData };
+    throw error;
   }
 
   return response.json();
@@ -70,7 +76,7 @@ export const logout = async (accessToken: string): Promise<void> => {
 };
 
 export const fetchUserProfile = async (accessToken: string): Promise<User> => {
-  const response = await fetch(`${API_BASE_URL}/user/profile`, {
+  const response = await fetch(`${API_BASE_URL}/users/profile`, {
     method: 'GET',
     headers: {
       'Content-Type': 'application/json',

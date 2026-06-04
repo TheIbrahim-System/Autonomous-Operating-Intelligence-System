@@ -59,3 +59,5 @@ export interface OverrideAction {
   reason: string;
   details?: { [key: string]: any };
 }
+
+export type { AppEvent } from './events';

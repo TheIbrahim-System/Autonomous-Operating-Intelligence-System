@@ -1,6 +1,6 @@
-# Frontend Performance Optimization Strategies for JARVIS Cognitive Operating Platform
+# Frontend Performance Optimization Strategies for A.O.I.S — Autonomous Operating Intelligence System
 
-This document outlines the performance optimization strategies applied and recommended for the JARVIS Cognitive Operating Platform frontend. Performance is critical for a real-time, cognitive operating interface, ensuring responsiveness, scalability, and a low-latency user experience.
+This document outlines the performance optimization strategies applied and recommended for the A.O.I.S — Autonomous Operating Intelligence System frontend. Performance is critical for a real-time, cognitive operating interface, ensuring responsiveness, scalability, and a low-latency user experience.
 
 ## General Principles
 
@@ -81,4 +81,4 @@ React Query provides powerful caching and data synchronization.
 *   **Mutations**: Use `useMutation` for data modifications, and leverage `onSuccess` to invalidate relevant queries, ensuring the UI reflects the latest state without full page reloads.
 *   **Optimistic Updates**: For actions where immediate feedback is desired (e.g., toggling a setting), implement optimistic updates with `useMutation` to update the UI before the server response, rolling back on error.
 
-By diligently applying these strategies, the JARVIS frontend will maintain its high performance and responsiveness, crucial for a production-grade cognitive operating platform.
+By diligently applying these strategies, A.O.I.S frontend will maintain its high performance and responsiveness, crucial for a production-grade cognitive operating platform.
